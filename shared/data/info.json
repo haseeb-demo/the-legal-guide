@@ -1,0 +1,105 @@
+{
+  "longitude": 74.33611479999999,
+  "input_id": "0d72db04-f18c-49c7-99cb-5f4877a88a7e",
+  "link": "https://www.google.com/maps/place/The+Legal+Guide/data=!4m7!3m6!1s0x864f298ba2ede7c9:0x2dd7c782ea3086b5!8m2!3d31.5070158!4d74.3361148!16s%2Fg%2F11ywzdztsx!19sChIJyeftoospT4YRtYYw6oLH1y0?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "3303328216788272821",
+  "title": "The Legal Guide",
+  "categories": [
+    "Law firm"
+  ],
+  "category": "Law firm",
+  "address": "Office 13, First Floor, Centre Point Plaza Gulberg 3, Block E 2 Gulberg III, Lahore, Pakistan",
+  "open_hours": {
+    "Friday": [
+      "9 AM–12 AM"
+    ],
+    "Monday": [
+      "9 AM–12 AM"
+    ],
+    "Saturday": [
+      "9 AM–12 AM"
+    ],
+    "Sunday": [
+      "Closed"
+    ],
+    "Thursday": [
+      "9 AM–12 AM"
+    ],
+    "Tuesday": [
+      "9 AM–12 AM"
+    ],
+    "Wednesday": [
+      "9 AM–12 AM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "+92 325 3255553",
+  "plus_code": "G84P+RC Lahore, Pakistan",
+  "review_count": 1,
+  "review_rating": 5,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+  },
+  "latitude": 31.507015799999998,
+  "longtitude": 74.33611479999999,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd4krip7k0txsi4H1ZpIjcolxtKCYAc-rtpuuwlW-zDPdTUEH2AuqG3Acj9JKHkFbx7olg06eve8t5qJ5cPQteNmvtHEC2hUp3Chn0F5X-L3ar0DntP78kckY-V0xfySzja_tNsVRNlg4A=w408-h408-k-no",
+  "timezone": "Asia/Karachi",
+  "price_range": "",
+  "data_id": "0x864f298ba2ede7c9:0x2dd7c782ea3086b5",
+  "street_view_url": "",
+  "place_id": "ChIJyeftoospT4YRtYYw6oLH1y0",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "107313938242288384865",
+    "name": "The Legal Guide (Owner)",
+    "link": "https://www.google.com/maps/contrib/107313938242288384865"
+  },
+  "complete_address": {
+    "borough": "Block E2 Block E 2 Gulberg III",
+    "street": "Office 13, First Floor, Centre Point Plaza Gulberg 3",
+    "city": "Lahore",
+    "postal_code": "",
+    "state": "",
+    "country": "PK"
+  },
+  "credit_cards_accepted": null,
+  "about": null,
+  "user_reviews": [
+    {
+      "Name": "Kafeel Ahmed",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjWonx-hH6ACrgH9TC7pyAAbFBHaDkt4c2JM6qtnVt9iR9aNDc4=s120-c-rp-mo-ba12-br100",
+      "Rating": 5,
+      "Description": "",
+      "Images": null,
+      "When": "2 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25SamNtUndXRWhZVUdKSmJqaFNVWGRrVnpOak1tYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/118143830656388489357/reviews?hl=en-US",
+      "posted_at_unix_micros": 1791203152997161,
+      "updated_at_unix_micros": 1791203152997161,
+      "language": "",
+      "translated_lang": "",
+      "text_original": "",
+      "text_translated": "",
+      "published_at": "2026-10-05T12:25:52.997161Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
